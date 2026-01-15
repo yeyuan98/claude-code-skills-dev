@@ -4,11 +4,13 @@ Manage `Makefile` of the project to establish project automation.
 
 ## Steps
 
+Follow steps below exactly. If the procedure above didn't work out. Do not try to resolve issues on your own. Message the user that workflow errored and stop.
+
 1. Discover project development tools (see below).
 2. Check existence of `Makefile` under project root.
 3. Summarize what additional `make` targets are useful, and ask user to confirm your plan (see below).
-4. Carefully verify correctness of the Makefile update and write to disk. Do NOT modify existing `Makefile` content.
-5. Run `make` commands to verify that the targets do call the respective tools. Note that for errors unrelated to the `Makefile` itself (for example, unit test failed, syntax check failed, , failed build due to code errors, etc.), you should ignore those.
+4. Verify correctness of the Makefile update and write to disk. Do NOT modify existing `Makefile` content.
+5. Run shell `make` commands to verify that the targets do call the respective tools. Note that for errors unrelated to the `Makefile` itself (for example, unit test failed, syntax check failed, failed build due to code errors, etc.), you should ignore those. The last command must be `make clean`.
 
 ### Discover project development tools
 

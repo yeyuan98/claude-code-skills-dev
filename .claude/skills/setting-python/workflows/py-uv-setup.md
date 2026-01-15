@@ -4,13 +4,13 @@ Use `uv` to initialize python project (package) structure.
 
 ## Steps
 
-All commands should be run with shell.
+Follow steps below exactly. If the procedure above didn't work out. Do not try to resolve issues on your own. Message the user that workflow errored and stop.
 
-1. Run `uv` to check existence. If not, message the user that `uv` is required and stop.
-2. Run `uv init` to initialize project.
-3. Edit `pyproject.toml` to setup repository mirrors (see below).
-4. Run `uv add --dev ruff`, `uv add --dev mypy` to add development tools.
-5. Edit `pyproject.toml` to setup linter configuration (see below).
+1. Run shell `uv` to check existence. If not, message the user that `uv` is required and stop.
+2. Run shell `uv init` to initialize project.
+3. Edit file `pyproject.toml` to setup repository mirrors (see below).
+4. Run shell two times (one command at a time) `uv add --dev ruff`, `uv add --dev mypy` to add development tools.
+5. Edit file `pyproject.toml` to setup linter configuration (see below).
 
 ### Repository mirrors
 
@@ -27,7 +27,7 @@ url = "http://mirrors.aliyun.com/pypi/simple/"
 Add the following sections to `pyproject.toml`:
 
 ```toml
-[[tool.ruff.lint]]
+[tool.ruff.lint]
 select = [
     "E",   # pycodestyle errors
     "W",   # pycodestyle warnings
@@ -43,11 +43,7 @@ ignore = [
     "C901",  # too complex
 ]
 
-[[tool.ruff.format]]
+[tool.ruff.format]
 quote-style = "double"
 indent-style = "space"
 ```
-
-### What if: procedure failure
-
-If the procedure above didn't work out. Do not try to resolve issues on your own. Message the user that the py-setup-uv workflow failed and then stop.
