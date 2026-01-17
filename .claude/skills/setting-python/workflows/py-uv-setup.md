@@ -11,6 +11,7 @@ Follow steps below exactly. If the procedure above didn't work out. Do not try t
 3. Edit file `pyproject.toml` to setup repository mirrors (see below).
 4. Run shell two times (one command at a time) `uv add --dev ruff`, `uv add --dev mypy` to add development tools.
 5. Edit file `pyproject.toml` to setup linter configuration (see below).
+6. Edit file `CLAUDE.md` to add uv-specific instructions (see below).
 
 ### Repository mirrors
 
@@ -46,4 +47,13 @@ ignore = [
 [tool.ruff.format]
 quote-style = "double"
 indent-style = "space"
+```
+
+### CLAUDE.md uv-specific content
+
+If the following is not in `./CLAUDE.md` or there is no `./CLAUDE.md`, Edit file and add to the end:
+
+```md
+**Note**
+When running python and commands configured by uv (typical: pytest, ruff), always use `uv run ...`.
 ```

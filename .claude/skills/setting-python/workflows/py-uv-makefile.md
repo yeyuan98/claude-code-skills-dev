@@ -37,4 +37,4 @@ Use `uv run ...` or `uv run -m ...` for development tools. For general tools suc
 
 #### clean target
 
-`clean` should remove typical temporary files including python compile cache, Ruff cache, pytest cache, test result files.
+`clean` should remove typical temporary files including python compile cache, Ruff cache, pytest cache, mypy cache, test result files.
