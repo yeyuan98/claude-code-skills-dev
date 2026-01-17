@@ -1,0 +1,14 @@
+{
+  "name": "python-dev-tools",
+  "version": "1.0.0",
+  "description": "Python development environment setup with uv package manager",
+  "author": {
+    "name": "Ye Yuan",
+    "email": "rlxawdhp4@mozmail.com"
+  },
+  "homepage": "https://github.com/yeyuan98/claude-code-customization#python-dev-tools",
+  "repository": "https://github.com/yeyuan98/claude-code-customization",
+  "license": "MIT",
+  "keywords": ["python", "uv", "development", "tooling", "makefile"],
+  "categories": ["development", "python"]
+}

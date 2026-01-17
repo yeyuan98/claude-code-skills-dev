@@ -1,6 +1,7 @@
 ---
 name: investigating-git-repo
-description: Answer questions about a github repository (projects on github)
+version: 1.0.0
+description: Answers questions about GitHub repositories by cloning and analyzing them. Use when the user asks about GitHub repositories, needs code analysis, or wants to explore repository structure.
 allowed-tools: Read, Bash, AskUserQuestion
 ---
 

@@ -1,0 +1,14 @@
+{
+  "name": "github-automation-tools",
+  "version": "1.0.0",
+  "description": "GitHub repository automation tools including analysis and PyPI publishing",
+  "author": {
+    "name": "Ye Yuan",
+    "email": "rlxawdhp4@mozmail.com"
+  },
+  "homepage": "https://github.com/yeyuan98/claude-code-customization#github-automation-tools",
+  "repository": "https://github.com/yeyuan98/claude-code-customization",
+  "license": "MIT",
+  "keywords": ["github", "git", "ci-cd", "pypi", "automation", "workflows"],
+  "categories": ["productivity", "github"]
+}

@@ -1,6 +1,7 @@
 ---
 name: adding-github-actions-pypi-release
-description: Add Github Actions for pypi release of a Python package
+version: 1.0.0
+description: Adds GitHub Actions workflows for publishing Python packages to PyPI and TestPyPI. Use when the user mentions PyPI publishing, GitHub Actions, package deployment, CI/CD automation, or Python package release.
 allowed-tools: Read, Edit, Bash, AskUserQuestion, Glob, Write
 ---
 
@@ -68,7 +69,7 @@ Create two workflow files using the templates in the templates/ directory:
 
 **File 1: .github/workflows/release.yml**
 
-Read the template from `.claude/skills/adding-github-actions-pypi-release/templates/release.yml`
+Read the template from `./templates/release.yml`
 Replace the following placeholders:
 - `{{PYTHON_VERSION}}` → user's chosen Python version
 - `{{PACKAGE_NAME}}` → user's PyPI package name
@@ -77,7 +78,7 @@ Write the file to `.github/workflows/release.yml`
 
 **File 2: .github/workflows/publish-testpypi.yml**
 
-Read the template from `.claude/skills/adding-github-actions-pypi-release/templates/publish-testpypi.yml`
+Read the template from `./templates/publish-testpypi.yml`
 Replace the following placeholders:
 - `{{PYTHON_VERSION}}` → user's chosen Python version
 - `{{PACKAGE_NAME}}` → user's PyPI package name

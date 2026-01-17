@@ -1,0 +1,40 @@
+{
+  "name": "claude-dev-automation",
+  "version": "1.0.0",
+  "description": "Development automation plugins.",
+  "owner": {
+    "name": "Ye Yuan",
+    "email": "rlxawdhp4@mozmail.com"
+  },
+  "homepage": "https://github.com/yeyuan98/claude-code-skills-dev",
+  "repository": "https://github.com/yeyuan98/claude-code-skills-dev",
+  "license": "MIT",
+  "plugins": [
+    {
+      "name": "python-dev-tools",
+      "description": "Python development environment setup with uv package manager",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ye Yuan",
+        "email": "rlxawdhp4@mozmail.com"
+      },
+      "source": "./plugins/python-dev-tools",
+      "category": "development",
+      "tags": ["python", "uv", "development", "tooling"],
+      "keywords": ["python", "uv", "package-manager", "makefile", "project-setup"]
+    },
+    {
+      "name": "github-automation-tools",
+      "description": "GitHub repository automation tools including analysis and PyPI publishing",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ye Yuan",
+        "email": "rlxawdhp4@mozmail.com"
+      },
+      "source": "./plugins/github-automation-tools",
+      "category": "productivity",
+      "tags": ["github", "git", "ci-cd", "pypi", "automation"],
+      "keywords": ["github", "repository", "pypi", "publishing", "workflows", "actions"]
+    }
+  ]
+}

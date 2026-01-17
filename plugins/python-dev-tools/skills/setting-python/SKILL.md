@@ -1,6 +1,7 @@
 ---
 name: setting-python
-description: Setting up and maintaining python development environment.
+version: 1.0.0
+description: Sets up and maintains Python development environments. Use when the user mentions Python setup, environment configuration, uv package manager, project initialization, or development tooling.
 allowed-tools: Read, Edit, Bash, AskUserQuestion
 ---
 
